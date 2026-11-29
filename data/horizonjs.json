@@ -1,0 +1,28 @@
+{
+  "series": {
+    "name": "HorizonJS",
+    "tagline": "Beyond the conventional JS limits",
+    "description": "Bringing the Python AI/ML ecosystem and high-performance native libraries to TypeScript & Node.js."
+  },
+  "projects": [
+    {
+      "name": "Bateleur",
+      "repo": "Anujanthwal-dotcom/Bateleur",
+      "npm": "bateleur",
+      "category": "Deep Learning",
+      "inspiredBy": "PyTorch",
+      "engine": "LibTorch 2.5.1 (N-API)",
+      "status": "released",
+      "summary": "PyTorch alternative for Node.js & TypeScript with tensors, autograd, nn modules, optimizers, and TorchScript."
+    },
+    {
+      "name": "Tayra",
+      "repo": "Anujanthwal-dotcom/Tayra",
+      "category": "Computer Vision",
+      "inspiredBy": "OpenCV (cv2)",
+      "engine": "OpenCV 4.10.0 Static (N-API v8)",
+      "status": "alpha",
+      "summary": "Self-contained OpenCV 4.10.0 bindings for Node.js & TypeScript with headless server support and async pipelines."
+    }
+  ]
+}
