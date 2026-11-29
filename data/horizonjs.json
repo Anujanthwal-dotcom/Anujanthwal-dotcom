@@ -16,8 +16,8 @@
       "summary": "PyTorch alternative for Node.js & TypeScript with tensors, autograd, nn modules, optimizers, and TorchScript."
     },
     {
-      "name": "Tayra",
-      "repo": "Anujanthwal-dotcom/Tayra",
+      "name": "TayraCV",
+      "repo": "Anujanthwal-dotcom/TayraCV",
       "category": "Computer Vision",
       "inspiredBy": "OpenCV (cv2)",
       "engine": "OpenCV 4.10.0 Static (N-API v8)",
