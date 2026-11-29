@@ -34,16 +34,10 @@ Building <strong>HorizonJS</strong> — bringing the Python AI/ML ecosystem and 
 | [**Tayra**](https://github.com/Anujanthwal-dotcom/Tayra)<br/><sub>Computer Vision</sub> | OpenCV (cv2) | `OpenCV 4.10.0 Static (N-API v8)` | [![GitHub Stars](https://img.shields.io/github/stars/Anujanthwal-dotcom/Tayra?style=flat-square&logo=github&label=stars&color=1e293b)](https://github.com/Anujanthwal-dotcom/Tayra)<br/>[![Status](https://img.shields.io/badge/status-alpha-f59e0b?style=flat-square)](https://github.com/Anujanthwal-dotcom/Tayra) | Self-contained OpenCV 4.10.0 bindings for Node.js & TypeScript with headless server support and async pipelines. |
 <!-- HORIZONJS:PROJECTS:END -->
 
-<details>
-<summary><strong>How to add a new HorizonJS package to this list</strong></summary>
-
-1. Open [`data/horizonjs.json`](./data/horizonjs.json) and append a new entry under `"projects"`:
-
----
 
 ## About Me
 
-- **Systems & Runtime Builder:** JavaScript/TypeScript & Rust enthusiast focused on backend engineering, native Node.js addons (`N-API`), and high-performance runtimes.
+- **Builder:** JavaScript/TypeScript & Rust enthusiast focused on backend engineering, native Node.js addons (`N-API`), and high-performance runtimes.
 - **Experience & Open Source:** Ex-SDE Intern and **SSOC'25** contributor, consistently shipping full-stack systems and native tooling.
 - **Current Exploration:** Bridging C++ (`LibTorch`, `OpenCV`) and Rust cores directly into ergonomic, memory-safe TypeScript packages.
 
