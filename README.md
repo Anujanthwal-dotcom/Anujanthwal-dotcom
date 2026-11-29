@@ -39,23 +39,6 @@ Building <strong>HorizonJS</strong> — bringing the Python AI/ML ecosystem and 
 
 1. Open [`data/horizonjs.json`](./data/horizonjs.json) and append a new entry under `"projects"`:
 
-```json
-{
-  "name": "PackageName",
-  "repo": "Anujanthwal-dotcom/PackageName",
-  "npm": "package-name",
-  "category": "Domain (e.g., Scientific Computing)",
-  "inspiredBy": "Python Library",
-  "engine": "Underlying C++/Rust Core (N-API)",
-  "status": "alpha",
-  "summary": "One-line summary of what the package brings to TS/JS."
-}
-```
-
-2. Run `node scripts/generate-readme.mjs` locally — or simply push to `main` (even via the GitHub web editor) and the [README sync workflow](./.github/workflows/update-readme.yml) will regenerate this table automatically. *(Omit `"npm"` if the package isn't published to npm yet.)*
-
-</details>
-
 ---
 
 ## About Me
