@@ -23,7 +23,7 @@ Building <strong>HorizonJS</strong> — bringing the Python AI/ML ecosystem and 
 
 ## HorizonJS — Beyond the Conventional JS Limits
 
-> **The Mission:** Python shouldn't have a monopoly on high-performance AI/ML and systems tooling. **HorizonJS** is an ongoing series of TypeScript & Node.js packages backed by native **C++ / Rust / N-API** bindings — pairing Python-grade developer ergonomics with zero-compromise native speed and full type safety.
+> **The Mission:** Exploring the world beyond the conventional NodeJS development including AI/ML, system tooling and high performance libraries.
 
 **Published & Active Packages:** <!-- HORIZONJS:COUNT:START -->2<!-- HORIZONJS:COUNT:END -->
 
