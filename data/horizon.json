@@ -1,8 +1,8 @@
 {
   "series": {
-    "name": "HorizonJS",
-    "tagline": "Beyond the conventional JS limits",
-    "description": "Bringing the Python AI/ML ecosystem and high-performance native libraries to TypeScript & Node.js."
+    "name": "Horizon",
+    "tagline": "High-performance JS/TS & Python libraries, built on Rust",
+    "description": "Creating high-performance packages and libraries for the JS/TS and Python ecosystems based on Rust."
   },
   "projects": [
     {

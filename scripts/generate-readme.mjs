@@ -8,7 +8,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 
-const DATA_PATH = path.join(ROOT_DIR, 'data', 'horizonjs.json');
+const DATA_PATH = path.join(ROOT_DIR, 'data', 'horizon.json');
 const README_PATH = path.join(ROOT_DIR, 'README.md');
 
 const REPO_PATTERN = /^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/;
@@ -30,7 +30,7 @@ function escapeCell(value) {
 }
 
 /**
- * Validates the parsed horizonjs.json registry and throws on schema errors.
+ * Validates the parsed horizon.json registry and throws on schema errors.
  */
 export function validateRegistry(data) {
   if (!data || typeof data !== 'object') {
@@ -84,7 +84,7 @@ export function validateRegistry(data) {
 }
 
 /**
- * Builds the badges cell for a single HorizonJS project row.
+ * Builds the badges cell for a single Horizon project row.
  */
 function renderProjectBadges(project) {
   const repoUrl = `https://github.com/${project.repo}`;
@@ -105,7 +105,7 @@ function renderProjectBadges(project) {
 }
 
 /**
- * Renders the HorizonJS project showcase table in Markdown.
+ * Renders the Horizon project showcase table in Markdown.
  */
 export function renderProjectsSection(projects) {
   const header = [
@@ -138,8 +138,8 @@ export function renderProjectsSection(projects) {
  * Replaces the content between matching HTML comment markers.
  */
 function replaceMarkerBlock(content, markerName, replacement, { inline = false } = {}) {
-  const startTag = `<!-- HORIZONJS:${markerName}:START -->`;
-  const endTag = `<!-- HORIZONJS:${markerName}:END -->`;
+  const startTag = `<!-- HORIZON:${markerName}:START -->`;
+  const endTag = `<!-- HORIZON:${markerName}:END -->`;
   const startIdx = content.indexOf(startTag);
   const endIdx = content.indexOf(endTag);
 
@@ -183,20 +183,20 @@ function main() {
 
   if (checkOnly) {
     if (currentReadme !== nextReadme) {
-      console.error('README.md is out of sync with data/horizonjs.json. Run: node scripts/generate-readme.mjs');
+      console.error('README.md is out of sync with data/horizon.json. Run: node scripts/generate-readme.mjs');
       process.exit(1);
     }
-    console.log(`README.md is in sync (${registry.projects.length} HorizonJS packages).`);
+    console.log(`README.md is in sync (${registry.projects.length} Horizon packages).`);
     return;
   }
 
   if (currentReadme === nextReadme) {
-    console.log(`README.md already up to date (${registry.projects.length} HorizonJS packages).`);
+    console.log(`README.md already up to date (${registry.projects.length} Horizon packages).`);
     return;
   }
 
   fs.writeFileSync(README_PATH, nextReadme, 'utf8');
-  console.log(`Updated README.md with ${registry.projects.length} HorizonJS packages.`);
+  console.log(`Updated README.md with ${registry.projects.length} Horizon packages.`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === __filename) {
